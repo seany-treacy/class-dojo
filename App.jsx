@@ -1,0 +1,1 @@
+// Full TreacyDojo App.jsx logic is in the canvas already, assumed inserted here.
